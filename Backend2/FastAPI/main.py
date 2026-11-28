@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 
+
 app = FastAPI()
 
 @app.get("/")
@@ -12,3 +13,5 @@ async def root():
 @app.get("/url")
 async def root():
     return {"  url_curso" : "https://fastapi.tiangolo.com/es/"}
+
+
